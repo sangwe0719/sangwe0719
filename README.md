@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=9ACB34&height=300&section=header&text=Hello!%20🙌&fontSize=90)
+![header](https://capsule-render.vercel.app/api?type=waving&color=10b981&height=220&section=header&text=From%20Data%20to%20Value&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=Data%20Engineering%20and%20Backend%20Development&descSize=18&descAlignY=55)
 
 ## Introduction 😊 
 안녕하세요. 여기는 개발자 마상위의 workplace입니다. 
